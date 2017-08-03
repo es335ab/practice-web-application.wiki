@@ -9,7 +9,7 @@
   category_name : string,
   user_id : int,
   user_name : string,
-  tags [
+  tags : [
     {
       id : int,
       name : string
@@ -40,34 +40,9 @@
 
 ```
 {
-  title : string,
-  description : string,
-  category_id : int,
-  user_id : int,
-  tags [
-    {
-      id : int,
-      name : string
-    },
-    {
-      id : int,
-      name : string
-    }
-    、、、
-  ],
-  items : [
-    {
-      id : int,
-      kind : int,
-      content : json
-    },
-    {
-      id : int,
-      kind : int,
-      content : json
-    },
-    、、、
-  ]
+  kind : int,
+  index : int,
+  content : json
 }
 ```
 
@@ -76,34 +51,9 @@
 ```
 {
   id : int,
-  title : string,
-  description : string,
-  category_id : int,
-  user_id : int,
-  tags [
-    {
-      id : int,
-      name : string
-    },
-    {
-      id : int,
-      name : string
-    }
-    、、、
-  ],
-  items : [
-    {
-      id : int,
-      kind : int,
-      content : json
-    },
-    {
-      id : int,
-      kind : int,
-      content : json
-    },
-    、、、
-  ]
+  kind : int,
+  index : int,
+  content : json
 }
 ```
 

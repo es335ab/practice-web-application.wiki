@@ -7,6 +7,8 @@
   description : string,
   category_id : int,
   category_name : string,
+  user_id : int,
+  user_name : string,
   tags [
     {
       id : int,
@@ -41,7 +43,7 @@
   title : string,
   description : string,
   category_id : int,
-  category_name : string,
+  user_id : int,
   tags [
     {
       id : int,
@@ -77,7 +79,7 @@
   title : string,
   description : string,
   category_id : int,
-  category_name : string,
+  user_id : int,
   tags [
     {
       id : int,
